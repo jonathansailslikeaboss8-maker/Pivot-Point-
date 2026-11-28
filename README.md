@@ -8,7 +8,8 @@ AI was used in the creation of this project.
 - Berthing and Unberthing missions
 - Shifting missions
 - Check rides and type ratings for different ship types and propulsion systems
-- Towing and ship assist 
+- Towing and ship assist
+- Offshore and windfarm jobs 
 
 # Features 
 - Send your mooring lines ashore
