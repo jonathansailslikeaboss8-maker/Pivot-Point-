@@ -17,7 +17,8 @@ AI was used in the creation of this project.
 - Free roam
 - Full control of ships systems
 - Raise and lower ramps on supported ships
-- See propulsion through the deck  
+- See propulsion through the deck
+- Video capture of Arrival and departure runs 
 
  # Propulsion types 
  - Twin screw
