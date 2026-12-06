@@ -33,7 +33,7 @@ AI was used in the creation of this project.
 # License
 All Rights Reserved
 
-Copyright (c) 2026 NAVlad
+Copyright (c) 2026
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
